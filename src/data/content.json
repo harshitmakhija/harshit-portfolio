@@ -1,0 +1,177 @@
+{
+  "resumeUrl": "https://tinyurl.com/yu9y349y",
+  "experiences": [
+    {
+      "company": "slice",
+      "industry": "Fintech / Payments",
+      "role": "Software Engineer",
+      "duration": "Nov 2025 – Present",
+      "location": "Bengaluru",
+      "logo": "/logos/slice.svg",
+      "bullets": [
+        "Designed scalable Java Spring Boot microservices for the Lending Orchestrator, handling loan origination, underwriting, and repayment via REST APIs on AWS",
+        "Architected a circuit-breaker framework across **12+** downstream dependencies with P0/P1 tier classification — during a **10-min** production incident, **100%** of users stayed operational instead of full outage",
+        "Implemented Sentry-based observability across critical journeys, reducing mean time to resolution for production incidents"
+      ],
+      "tech": [
+        "Java",
+        "Spring Boot",
+        "Node.js",
+        "AWS",
+        "REST APIs",
+        "Sentry"
+      ]
+    },
+    {
+      "company": "Zupee",
+      "industry": "Real Money Gaming",
+      "role": "Backend Engineer",
+      "duration": "Jul 2024 – Nov 2025",
+      "location": "Gurugram",
+      "logo": "/logos/zupee.svg",
+      "bullets": [
+        "Owned end-to-end microservice development for KYC platform using Node.js/Express with PostgreSQL and MongoDB",
+        "Built a dynamic vendor-switching system with automatic failover, achieving **~15%** improvement in system uptime",
+        "Migrated legacy APIs to scalable microservices, improving modularity and deployment reliability",
+        "Built monitoring dashboards using New Relic for real-time performance analysis"
+      ],
+      "tech": [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "MongoDB",
+        "New Relic",
+        "REST APIs"
+      ]
+    },
+    {
+      "company": "Rapido",
+      "industry": "Mobility Platform",
+      "role": "Associate Software Engineer",
+      "duration": "Jul 2022 – Dec 2023",
+      "location": "Bengaluru",
+      "logo": "/logos/rapido.svg",
+      "bullets": [
+        "Developed RESTful backend APIs using Java and Golang across microservices deployed on AWS and GCP",
+        "Built real-time event-processing pipelines using Kafka, reducing fraud rate by **~1%**",
+        "Increased test coverage by **19%** across the codebase"
+      ],
+      "tech": [
+        "Java",
+        "Golang",
+        "Kafka",
+        "AWS",
+        "GCP",
+        "PostgreSQL"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "ReCallQ",
+      "description": "An AI-powered adaptive quiz system built on LangGraph. Feed it any topic or your own study notes, and it generates questions and evaluates your answers. Get something wrong, and it doesn't just show the answer: it explains the concept, drops the difficulty, and re-asks from a different angle until you truly understand.",
+      "highlights": [
+        "Explains, re-asks, and adapts difficulty on wrong answers instead of just revealing the correct one",
+        "Tracks mastery per subtopic and always targets your weakest areas first",
+        "Supports LLM-knowledge mode and RAG mode for quizzing from your own uploaded notes"
+      ],
+      "tech": [
+        "LangGraph",
+        "Python"
+      ]
+    },
+    {
+      "title": "Mosie Travel and Tours",
+      "description": "A travel booking website built as a freelance project for a Philippines-based tour operator.",
+      "highlights": [
+        "Showcases joiner and private tour packages, including multi-day itineraries like 3D2N trips, with pricing and details",
+        "Built end-to-end as a freelance engagement, from design to deployment"
+      ],
+      "tech": [
+        "React",
+        "Next.js"
+      ],
+      "liveUrl": "https://mosietravelandtours.com/"
+    }
+  ],
+  "techStack": [
+    {
+      "category": "Languages",
+      "icon": "code",
+      "technologies": [
+        "Java",
+        "Node.js",
+        "Python",
+        "C++",
+        "JavaScript",
+        "TypeScript"
+      ]
+    },
+    {
+      "category": "Backend",
+      "icon": "server",
+      "technologies": [
+        "Spring Boot",
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "gRPC"
+      ]
+    },
+    {
+      "category": "Databases",
+      "icon": "database",
+      "technologies": [
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "DynamoDB"
+      ]
+    },
+    {
+      "category": "Streaming",
+      "icon": "radio",
+      "technologies": [
+        "Apache Kafka",
+        "AWS Kinesis"
+      ]
+    },
+    {
+      "category": "Cloud",
+      "icon": "cloud",
+      "technologies": [
+        "AWS",
+        "GCP"
+      ]
+    },
+    {
+      "category": "DevOps",
+      "icon": "container",
+      "technologies": [
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CI/CD"
+      ]
+    },
+    {
+      "category": "Observability",
+      "icon": "activity",
+      "technologies": [
+        "Grafana",
+        "Prometheus",
+        "New Relic",
+        "Sentry"
+      ]
+    },
+    {
+      "category": "AI Tools",
+      "icon": "sparkles",
+      "technologies": [
+        "Claude Code",
+        "Cursor",
+        "LangGraph"
+      ]
+    }
+  ]
+}
